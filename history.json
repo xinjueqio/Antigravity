@@ -235,6 +235,10 @@
         {
             "version": "2.38.0",
             "execution_id": "4725664708952064"
+        },
+        {
+            "version": "2.39.0",
+            "execution_id": "6460267027103744"
         }
     ],
     "antigravity_ide": [
@@ -385,6 +389,10 @@
         {
             "version": "2.9.0",
             "execution_id": "4671306730438656"
+        },
+        {
+            "version": "2.10.0",
+            "execution_id": "5643617398816768"
         }
     ]
 }
