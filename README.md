@@ -3,30 +3,31 @@
 > [!TIP]
 > 本仓库由自动化脚本维护，每小时直接同步官网 releases 接口。
 
-**更新时间**: `2026-12-17 21:03:37`
+**更新时间**: `2026-12-18 01:20:28`
 
 ## 当前新版: Antigravity 2.0
 
-### 最新版本: `2.41.3`
+### 最新版本: `2.42.0`
 
-完整版本: `2.41.3-4519145484713984`
+完整版本: `2.42.0-6194469217894400`
 
 ### 快速下载
 
 | 平台 | 版本号 | 架构 | 下载链接 |
 | :--- | :--- | :--- | :--- |
-| **Windows** | `2.41.3` | x64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/windows-x64/Antigravity-x64.exe) |
-| **Windows** | `2.41.3` | ARM64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/windows-arm/Antigravity-arm64.exe) |
-| **macOS** | `2.41.3` | Apple Silicon | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/darwin-arm/Antigravity.dmg) |
-| **macOS** | `2.41.3` | Intel | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/darwin-x64/Antigravity.dmg) |
-| **Linux** | `2.41.3` | x64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/linux-x64/Antigravity.tar.gz) |
-| **Linux** | `2.41.3` | ARM64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/linux-arm/Antigravity.tar.gz) |
+| **Windows** | `2.42.0` | x64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/windows-x64/Antigravity-x64.exe) |
+| **Windows** | `2.42.0` | ARM64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/windows-arm/Antigravity-arm64.exe) |
+| **macOS** | `2.42.0` | Apple Silicon | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/darwin-arm/Antigravity.dmg) |
+| **macOS** | `2.42.0` | Intel | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/darwin-x64/Antigravity.dmg) |
+| **Linux** | `2.42.0` | x64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/linux-x64/Antigravity.tar.gz) |
+| **Linux** | `2.42.0` | ARM64 | [点击下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.42.0-6194469217894400/linux-arm/Antigravity.tar.gz) |
 
 <details open>
 <summary>Antigravity 2.0 历史版本</summary>
 
 | 版本号 | 构建 ID | Windows x64 | Windows ARM64 | macOS Apple Silicon | macOS Intel | Linux x64 | Linux ARM64 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2.41.3` | `4519145484713984` | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/windows-x64/Antigravity-x64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/windows-arm/Antigravity-arm64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/darwin-arm/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/darwin-x64/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/linux-x64/Antigravity.tar.gz) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.3-4519145484713984/linux-arm/Antigravity.tar.gz) |
 | `2.41.2` | `6477684595884032` | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.2-6477684595884032/windows-x64/Antigravity-x64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.2-6477684595884032/windows-arm/Antigravity-arm64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.2-6477684595884032/darwin-arm/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.2-6477684595884032/darwin-x64/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.2-6477684595884032/linux-x64/Antigravity.tar.gz) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.2-6477684595884032/linux-arm/Antigravity.tar.gz) |
 | `2.41.1` | `6030960702128128` | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.1-6030960702128128/windows-x64/Antigravity-x64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.1-6030960702128128/windows-arm/Antigravity-arm64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.1-6030960702128128/darwin-arm/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.1-6030960702128128/darwin-x64/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.1-6030960702128128/linux-x64/Antigravity.tar.gz) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.1-6030960702128128/linux-arm/Antigravity.tar.gz) |
 | `2.41.0` | `4809739280973824` | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.0-4809739280973824/windows-x64/Antigravity-x64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.0-4809739280973824/windows-arm/Antigravity-arm64.exe) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.0-4809739280973824/darwin-arm/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.0-4809739280973824/darwin-x64/Antigravity.dmg) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.0-4809739280973824/linux-x64/Antigravity.tar.gz) | [下载](https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.0-4809739280973824/linux-arm/Antigravity.tar.gz) |
